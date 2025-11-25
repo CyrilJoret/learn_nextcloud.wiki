@@ -11,17 +11,13 @@
 * Install docker (apt package docker.io)
 * Add vagrant user to docker group
 * Create a container for Postgres :
-    docker run \
-        -e POSTGRES_PASSWORD=carambar \
-        -v /var/lib/postgresql/18/docker:/var/lib/postgresql/18/docker \
-        -p 5432:5432 \
-        -d postgres:18
+
+docker run -e POSTGRES_PASSWORD=carambar -v /var/lib/postgresql/18/docker:/var/lib/postgresql/18/docker -p 5432:5432 -d postgres:18
 
 * Create a container for NextCloud :
-    docker run \
-        -v /var/www/html:/var/www/html \
-        -p 80:80 \
-        -d nextcloud
+
+docker run -v /var/www/html:/var/www/html -p 80:80 -d nextcloud
+
 ## In Nextcloud - Make the first connexion
 * Connect to the nextcloud web interface
 * Set an admin acount and a connexion to the postgres DB
