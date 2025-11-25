@@ -1,8 +1,7 @@
 # Steps
 
 ## On the host
-
-* Install a virtualisation tool (VirtualBox, HyperV, Qemu, ....)
+* Install a virtualisation solution (VirtualBox, HyperV, Qemu, ....)
 * Install Vagrant
 * Create a Vagrant VM with the box **generic-x64/debian12** and a bridge network
 
