@@ -7,7 +7,17 @@
 
 ## On the Vagrant VM - Start Nextcloud with docker
 * SSH in the Vgarant VM
-* Set a static IP to the VM
+* Set a static IP to the VM in **/etc/network/interfaces**
+
+<code>...
+iface eth0 inet static
+address 192.168.1.102
+netmask 255.255.255.0
+gateway 192.168.1.1
+dns-domain home
+dns-nameserver 192.168.1.1
+...</code>
+
 * Install docker (apt package docker.io)
 
 <code>sudo apt install docker.io</code>
