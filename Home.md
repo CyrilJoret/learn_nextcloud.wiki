@@ -9,14 +9,17 @@
 * SSH in the Vgarant VM
 * Set a static IP to the VM
 * Install docker (apt package docker.io)
+
+<code>sudo apt install docker.io</code>
+
 * Add vagrant user to docker group
 * Create a container for Postgres :
 
-docker run -e POSTGRES_PASSWORD=xxxxxxxxxx -v /var/lib/postgresql/18/docker:/var/lib/postgresql/18/docker -p 5432:5432 -d postgres:18
+<code>docker run -e POSTGRES_PASSWORD=xxxxxxxxxx -v /var/lib/postgresql/18/docker:/var/lib/postgresql/18/docker -p 5432:5432 -d postgres:18</code>
 
 * Create a container for NextCloud :
 
-docker run -v /var/www/html:/var/www/html -p 80:80 -d nextcloud
+<code>docker run -v /var/www/html:/var/www/html -p 80:80 -d nextcloud<code>
 
 ## In Nextcloud - Make the first connexion
 * Connect to the nextcloud web interface
